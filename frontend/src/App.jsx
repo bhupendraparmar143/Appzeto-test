@@ -1,50 +1,17 @@
-import {
-  BrowserRouter,
-  Routes,
-  Route,
-} from "react-router-dom";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
 
-import Login from "./pages/Login";
-import Signup from "./pages/Signup";
-import ChatPage from "./pages/ChatPage";
-
-import ProtectedRoute from "./components/ProtectedRoute";
-
+import TicketList from "./pages/TicketList";
+import TicketDetail from "./pages/TicketDetail";
+import CreateTicket from "./pages/CreateTicket";
+import './App.css'
 function App() {
-
   return (
     <BrowserRouter>
-
       <Routes>
-
-        {/* LOGIN */}
-        <Route
-          path="/"
-          element={<Login />}
-        />
-
-
-        {/* SIGNUP */}
-        <Route
-          path="/signup"
-          element={<Signup />}
-        />
-
-
-        {/* PROTECTED CHAT */}
-        <Route
-          path="/chat"
-          element={
-            <ProtectedRoute>
-
-              <ChatPage />
-
-            </ProtectedRoute>
-          }
-        />
-
+        <Route path="/" element={<TicketList />} />
+        <Route path="/create" element={<CreateTicket />} />
+        <Route path="/ticket/:id" element={<TicketDetail />} />
       </Routes>
-
     </BrowserRouter>
   );
 }

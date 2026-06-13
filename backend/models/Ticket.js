@@ -21,7 +21,7 @@ const ticketSchema = new mongoose.Schema(
       type: String,
       required: true,
       minlength: 5,
-      maxlength: 100,
+      // maxlength: 10000,
     },
 
     description: {
