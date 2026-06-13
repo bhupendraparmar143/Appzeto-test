@@ -1,0 +1,120 @@
+/* OPEN BUTTON */
+.group-btn{
+  flex:1;
+  padding:12px;
+  border:none;
+  border-radius:10px;
+  background:#2563eb;
+  color:white;
+  cursor:pointer;
+  font-size:14px;
+  font-weight:500;
+}
+
+
+/* OVERLAY */
+.modal-overlay{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.5);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  z-index:99999;
+}
+
+
+/* MODAL */
+.modal-box{
+  width:400px;
+  max-width:90%;
+  background:white;
+  border-radius:14px;
+  padding:25px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+
+.modal-box h2{
+  margin-bottom:20px;
+  color:#111827;
+}
+
+
+/* INPUT */
+.group-input{
+  width:100%;
+  padding:12px;
+  border:1px solid #d1d5db;
+  border-radius:10px;
+  margin-bottom:20px;
+  outline:none;
+  font-size:14px;
+}
+
+
+/* USERS */
+.users-list{
+  max-height:220px;
+  overflow-y:auto;
+  margin-bottom:20px;
+}
+
+
+/* USER ITEM */
+.user-item{
+  padding:12px;
+  border-radius:10px;
+  cursor:pointer;
+  margin-bottom:8px;
+  background:#f3f4f6;
+  transition:0.2s;
+}
+
+
+.user-item:hover{
+  background:#e5e7eb;
+}
+
+
+/* SELECTED USER */
+.active-user{
+  background:#2563eb;
+  color:white;
+}
+
+
+/* BUTTONS */
+.modal-buttons{
+  display:flex;
+  gap:10px;
+}
+
+
+/* CREATE */
+.create-btn{
+  flex:1;
+  padding:12px;
+  border:none;
+  border-radius:10px;
+  background:#2563eb;
+  color:white;
+  cursor:pointer;
+  font-weight:500;
+}
+
+
+/* CLOSE */
+.close-btn{
+  flex:1;
+  padding:12px;
+  border:none;
+  border-radius:10px;
+  background:#ef4444;
+  color:white;
+  cursor:pointer;
+  font-weight:500;
+}
